@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/southwell-github-app/static/css/main.f855e6bc.css",
+    "main.js": "/southwell-github-app/static/js/main.73df6fd2.js",
+    "static/js/453.cd6a9eb2.chunk.js": "/southwell-github-app/static/js/453.cd6a9eb2.chunk.js",
+    "static/media/logo.svg": "/southwell-github-app/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/southwell-github-app/index.html",
+    "main.f855e6bc.css.map": "/southwell-github-app/static/css/main.f855e6bc.css.map",
+    "main.73df6fd2.js.map": "/southwell-github-app/static/js/main.73df6fd2.js.map",
+    "453.cd6a9eb2.chunk.js.map": "/southwell-github-app/static/js/453.cd6a9eb2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.73df6fd2.js"
+  ]
+}
